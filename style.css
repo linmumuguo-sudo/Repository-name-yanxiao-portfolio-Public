@@ -1,0 +1,10 @@
+
+body{margin:0;background:#0a0a0a;color:white;font-family:Arial,sans-serif}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative}
+.glow{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,215,0,.25),transparent 70%);filter:blur(60px)}
+h1{font-size:72px;z-index:1}
+p,h2{z-index:1}
+.section{padding:80px 10%;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#151515;padding:30px;border-radius:20px;transition:.3s}
+.card:hover{transform:translateY(-8px)}
